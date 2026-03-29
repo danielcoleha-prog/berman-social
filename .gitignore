@@ -1,0 +1,10 @@
+# macOS metadata
+.DS_Store
+._*
+._.git
+
+# Node
+node_modules/
+package-lock.json
+package.json
+screenshot.js
